@@ -3,35 +3,47 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     background-color: #0d0d0d;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color: white;
+    color: #E0E0E0;
     line-height: 1.6;
 }
+
 header {
-    padding: 1rem;
+    padding: 1rem 0;
     text-align: center;
     color: white;
+    background-color: #000000;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 2;
 }
-nav ul{
+
+nav ul {
     display: flex;
     list-style: none;
     justify-content: end;
     gap: 20px;
 }
-nav ul li{
+
+nav ul li {
     margin: 0 15px;
 }
-nav ul li a{
+
+nav ul li a {
     text-decoration: none;
     color: white;
     transition: color 0.3s ease;
 }
-nav ul li a:hover{
-    color: #0B1D4D; 
+
+nav ul li a:hover {
+    color: #2B5D8C;
 }
-.inicio{
+
+.inicio {
     height: 100vh;
     display: flex;
     justify-content: center;
@@ -40,66 +52,183 @@ nav ul li a:hover{
     padding: 0 20px;
     color: white;
     border-bottom: 1px solid white;
+    background-image: url('https://images.unsplash.com/photo-1624696941338-934bf86c28b4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDN8fGNvZGlnb3xlbnwwfDB8MHx8fDA%3D');
+    background-size: cover;
+    background-position: center;
 }
-.inicio h1{
+
+.inicio h1 {
     font-size: 3rem;
     margin-bottom: 10px;
 }
-.inicio p{
+
+.inicio p {
     font-size: 1.5rem;
     opacity: 0.8;
 }
-section{
+
+section {
     padding: 60px 20px;
 }
-.title-section{
+
+.title-section {
     text-align: center;
     font-size: 2.5rem;
     margin-bottom: 40px;
-}   
-.container{
+    color: #fff;
+}
+
+.container {
     max-width: 1000px;
     margin: 0 auto;
 }
-.grid-education{
+
+.grid-education {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 10px;
 }
-.card{
-    background: #09F;
+
+.card {
+    background: #161616;
     padding: 20px;
     border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
     transition: transform 0.3s;
-    color: black;
+    border: 1px solid #333;
 }
-.card:hover{
+
+.card:hover {
     transform: translateY(-10px);
 }
-span{
-    color: white;
+
+.card h3 {
+    color: #2B5D8C;
+    margin-bottom: 5px;
+}
+
+span {
+    color: #888;
     font-size: 1rem;
     display: block;
     margin-bottom: 10px;
 }
 
-.skills-container{
+.skills-container {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 15px;
 }
-.skill{
-    background-color: #09F;
-    color: white;
+
+.skill {
+    background-color: #1A1A1A;
+    color: #2B5D8C;
     padding: 10px 20px;
     border-radius: 25px;
+    border: 1px solid #2B5D8C;
     font-weight: bold;
     font-size: 1.1rem;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
     transition: transform 0.3s;
 }
-.skill:hover{
+
+.skill:hover {
     transform: translateY(5px);
+}
+
+.grid-proyects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card-proyect {
+    background-color: #161616;
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card-proyect:hover {
+    transform: translateY(-10px);
+    border-color: #2B5D8C;
+}
+
+.card-proyect img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #333;
+}
+
+.proyect-info {
+    padding: 20px;
+}
+
+.proyect-info p {
+    margin-bottom: 20px;
+    color: #bbb;
+    font-size: 0.95rem;
+}
+
+.proyect-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    text-align: center;
+    flex: 1;
+}
+
+.btn-proyect {
+    background-color: #2B5D8C;
+    color: #000;
+}
+
+.btn-proyect:hover {
+    background-color: #1c4b76;
+}
+
+.btn-code {
+    background-color: transparent;
+    color: #2B5D8C;
+    border: 1px solid #2B5D8C;
+}
+
+.btn-code:hover {
+    background-color: rgba(77, 168, 218, 0.1);
+}
+.grid-certifications{
+    display: grid;
+    gap: 20px;
+}
+.item-certification{
+    display: flex;
+    align-items: center;
+    background: #161616;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #333;    
+}
+.icono-cert{
+    font-size: 2rem;
+    margin-right: 15px;
+}
+.info-cert h3{
+    font-size: 1.1rem;
+    color: #e0e0e0;
+    margin-bottom: 5px;
+}
+.info-cert p{
+    color: #888;
+    font-size: 0.9rem;
 }
